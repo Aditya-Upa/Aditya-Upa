@@ -1,7 +1,7 @@
 ## Hi, I’m Aditya 👋
 
 I’m a PhD researcher in **Computational Genomics / Bioinformatics**, focused on  
-**bioinformatics tool development**, **genomic data analysis**, and **data repository management**.
+**genomic data analysis**, **bioinformatics tool development**, and **data repository management**.
 
 ### 🔬 Research & Technical Interests
 - Genomic data science and large-scale data handling  
