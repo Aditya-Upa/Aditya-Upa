@@ -3,6 +3,7 @@
 PhD researcher in computational genomics at CSIR-Indian Institute of Chemical Biology, Kolkata (AcSIR).
 I write software that gets genome data into databases and onto the web, and I build machine-learning
 models for designing proteins and peptides.
+[ORCID](https://orcid.org/0000-0001-9829-5115) · [Google Scholar](https://scholar.google.com/citations?user=IdtJWPgAAAAJ)
 
 Most of my code lives in our lab's organization, [computational-genomics-lab](https://github.com/computational-genomics-lab).
 I am its most active committer, with 587 of the 1,652 commits in its public repositories, more than
@@ -74,4 +75,6 @@ Computers, music and grappling.
 
 ## Contact
 
-aditya.upadhyay@csiriicb.res.in
+- E-mail: aditya.upadhyay@csiriicb.res.in
+- ORCID: [0000-0001-9829-5115](https://orcid.org/0000-0001-9829-5115)
+- Google Scholar: [Aditya Upadhyay](https://scholar.google.com/citations?user=IdtJWPgAAAAJ)
