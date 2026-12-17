@@ -79,3 +79,5 @@ Computers, music and grappling.
 - E-mail: aditya.upadhyay@csiriicb.res.in
 - ORCID: [0000-0001-9829-5115](https://orcid.org/0000-0001-9829-5115)
 - Google Scholar: [Aditya Upadhyay](https://scholar.google.com/citations?user=IdtJWPgAAAAJ)
+- ResearchGate: [Aditya-Upadhyay-16](https://www.researchgate.net/profile/Aditya-Upadhyay-16)
+- LinkedIn: [aditya-upadhyay-b0a3631ba](https://www.linkedin.com/in/aditya-upadhyay-b0a3631ba/)
